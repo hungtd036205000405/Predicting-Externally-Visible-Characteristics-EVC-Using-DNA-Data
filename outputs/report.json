@@ -1,0 +1,306 @@
+{
+  "cleaning": {
+    "source": "full_dataset.csv",
+    "raw_shape": [
+      2481,
+      44
+    ],
+    "steps": [
+      {
+        "step": "check_columns",
+        "missing_cols": [],
+        "extra_cols": []
+      },
+      {
+        "step": "drop_null_after_numeric_coerce",
+        "null_cells_found": 0,
+        "rows_removed": 0
+      },
+      {
+        "step": "filter_snp_dosage_0_1_2",
+        "invalid_rows_removed": 0,
+        "rows_after": 2481
+      },
+      {
+        "step": "duplicate_check_only",
+        "exact_duplicate_rows": 424,
+        "action": "kept (no sample id to prove true duplicates)"
+      }
+    ],
+    "class_distribution": {
+      "eye": {
+        "0": 1438,
+        "2": 1043
+      },
+      "hair": {
+        "1": 150,
+        "2": 4,
+        "4": 816,
+        "5": 1511
+      },
+      "skin": {
+        "0": 8,
+        "1": 1,
+        "2": 1114,
+        "3": 157,
+        "4": 1201
+      }
+    },
+    "clean_shape": [
+      2481,
+      44
+    ],
+    "rows_removed_total": 0
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": "hair",
+    "train_val_rows": 1984,
+    "test_rows": 497,
+    "n_features": 41
+  },
+  "cv": {
+    "n_folds": 5,
+    "metric": "macro_f1",
+    "fold_details": [
+      {
+        "fold": 0,
+        "eye_LR": 0.9920528475628065,
+        "eye_SVM": 0.9920528475628065,
+        "eye_RF": 0.9920528475628065,
+        "hair_LR": 0.8658675015053646,
+        "hair_SVM": 0.8307502505975789,
+        "hair_RF": 0.8819560773818806,
+        "skin_LR": 0.7036733947419771,
+        "skin_SVM": 0.7861425672235268,
+        "skin_RF": 0.6702710044087841
+      },
+      {
+        "fold": 1,
+        "eye_LR": 1.0,
+        "eye_SVM": 0.997395440380515,
+        "eye_RF": 1.0,
+        "hair_LR": 0.6295110612141381,
+        "hair_SVM": 0.6018962734916042,
+        "hair_RF": 0.6351362500303317,
+        "skin_LR": 0.6586791480628846,
+        "skin_SVM": 0.8429970578824558,
+        "skin_RF": 0.6941727846762742
+      },
+      {
+        "fold": 2,
+        "eye_LR": 0.9922544142034924,
+        "eye_SVM": 0.9922544142034924,
+        "eye_RF": 0.9922544142034924,
+        "hair_LR": 0.8792908131245514,
+        "hair_SVM": 0.6172280550232563,
+        "hair_RF": 0.6523023656306468,
+        "skin_LR": 0.7879394378694528,
+        "skin_SVM": 0.891737306932022,
+        "skin_RF": 0.6836913300577103
+      },
+      {
+        "fold": 3,
+        "eye_LR": 1.0,
+        "eye_SVM": 1.0,
+        "eye_RF": 1.0,
+        "hair_LR": 0.6327193798177586,
+        "hair_SVM": 0.6350167708416767,
+        "hair_RF": 0.6732132728304027,
+        "skin_LR": 0.6547556612985064,
+        "skin_SVM": 0.6469625292321974,
+        "skin_RF": 0.6705693358903845
+      },
+      {
+        "fold": 4,
+        "eye_LR": 0.9974473845360492,
+        "eye_SVM": 0.9974473845360492,
+        "eye_RF": 0.9974473845360492,
+        "hair_LR": 0.641743911079999,
+        "hair_SVM": 0.6390729788899125,
+        "hair_RF": 0.6514275601698915,
+        "skin_LR": 0.5009741320501729,
+        "skin_SVM": 0.4933709846824634,
+        "skin_RF": 0.6895579549649317
+      }
+    ],
+    "mean": {
+      "eye": {
+        "LR": 0.9963509292604696,
+        "SVM": 0.9958300173365726,
+        "RF": 0.9963509292604696
+      },
+      "hair": {
+        "LR": 0.7298265333483623,
+        "SVM": 0.6647928657688059,
+        "RF": 0.6988071052086307
+      },
+      "skin": {
+        "LR": 0.6612043548045987,
+        "SVM": 0.732242089190533,
+        "RF": 0.681652481999617
+      }
+    },
+    "std": {
+      "eye": {
+        "LR": 0.003552142750154267,
+        "SVM": 0.0031466531630568633,
+        "RF": 0.003552142750154267
+      },
+      "hair": {
+        "LR": 0.11670326260058814,
+        "SVM": 0.0840337724140984,
+        "RF": 0.09236891268641487
+      },
+      "skin": {
+        "LR": 0.09336711116192352,
+        "SVM": 0.14487419164235674,
+        "RF": 0.009754850518113022
+      }
+    },
+    "best_models": {
+      "eye": "LR",
+      "hair": "LR",
+      "skin": "SVM"
+    }
+  },
+  "test": {
+    "eye": {
+      "model": "LR",
+      "accuracy": 0.9959758551307847,
+      "macro_f1": 0.995836265540699,
+      "weighted_f1": 0.9959789230338635
+    },
+    "hair": {
+      "model": "LR",
+      "accuracy": 0.9436619718309859,
+      "macro_f1": 0.6541307973294821,
+      "weighted_f1": 0.9489950117525411
+    },
+    "skin": {
+      "model": "SVM",
+      "accuracy": 0.9235412474849095,
+      "macro_f1": 0.7707796011002688,
+      "weighted_f1": 0.9299503020444527
+    }
+  },
+  "classification_reports": {
+    "eye": {
+      "0": {
+        "precision": 1.0,
+        "recall": 0.9932203389830508,
+        "f1-score": 0.9965986394557823,
+        "support": 295.0
+      },
+      "2": {
+        "precision": 0.9901960784313726,
+        "recall": 1.0,
+        "f1-score": 0.9950738916256158,
+        "support": 202.0
+      },
+      "accuracy": 0.9959758551307847,
+      "macro avg": {
+        "precision": 0.9950980392156863,
+        "recall": 0.9966101694915255,
+        "f1-score": 0.995836265540699,
+        "support": 497.0
+      },
+      "weighted avg": {
+        "precision": 0.9960153075314633,
+        "recall": 0.9959758551307847,
+        "f1-score": 0.9959789230338635,
+        "support": 497.0
+      }
+    },
+    "hair": {
+      "1": {
+        "precision": 0.5384615384615384,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.6829268292682927,
+        "support": 30.0
+      },
+      "2": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "4": {
+        "precision": 0.9870967741935484,
+        "recall": 0.9386503067484663,
+        "f1-score": 0.9622641509433962,
+        "support": 163.0
+      },
+      "5": {
+        "precision": 0.993103448275862,
+        "recall": 0.9504950495049505,
+        "f1-score": 0.9713322091062394,
+        "support": 303.0
+      },
+      "accuracy": 0.9436619718309859,
+      "macro avg": {
+        "precision": 0.6296654402327373,
+        "recall": 0.7056196723966875,
+        "f1-score": 0.6541307973294821,
+        "support": 497.0
+      },
+      "weighted avg": {
+        "precision": 0.9616920828470438,
+        "recall": 0.9436619718309859,
+        "f1-score": 0.9489950117525411,
+        "support": 497.0
+      }
+    },
+    "skin": {
+      "0": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 2.0
+      },
+      "2": {
+        "precision": 0.9758454106280193,
+        "recall": 0.8859649122807017,
+        "f1-score": 0.9287356321839081,
+        "support": 228.0
+      },
+      "3": {
+        "precision": 0.5272727272727272,
+        "recall": 1.0,
+        "f1-score": 0.6904761904761905,
+        "support": 29.0
+      },
+      "4": {
+        "precision": 0.9742489270386266,
+        "recall": 0.9537815126050421,
+        "f1-score": 0.9639065817409767,
+        "support": 238.0
+      },
+      "accuracy": 0.9235412474849095,
+      "macro avg": {
+        "precision": 0.7443417662348433,
+        "recall": 0.834936606221436,
+        "f1-score": 0.7707796011002688,
+        "support": 497.0
+      },
+      "weighted avg": {
+        "precision": 0.9469917652903231,
+        "recall": 0.9235412474849095,
+        "f1-score": 0.9299503020444527,
+        "support": 497.0
+      }
+    }
+  },
+  "charts": [
+    "outputs/charts/01_label_distribution.png",
+    "outputs/charts/02_cv_macro_f1.png",
+    "outputs/charts/03_cm_eye_LR.png",
+    "outputs/charts/03_cm_eye_RF.png",
+    "outputs/charts/03_cm_hair_LR.png",
+    "outputs/charts/03_cm_hair_RF.png",
+    "outputs/charts/03_cm_skin_RF.png",
+    "outputs/charts/03_cm_skin_SVM.png",
+    "outputs/charts/04_test_metrics.png"
+  ]
+}

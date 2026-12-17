@@ -1,0 +1,39 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Internal workspace & agent metadata
+.ua/
+.vscode/
+.idea/
+
+# Large raw genomic datasets (Download via Dryad links in README.md)
+data_dog/
+data_dog_coat/
+*.bed
+*.bim
+*.fam
+*.zip
+*.tsv
+*.loco.mlma
+
+# Large trained model binaries & intermediate fold dumps
+outputs/models/
+outputs/folds/
+outputs/template_preview/
+outputs/updated_slides_preview/
+outputs/advisor_slides_preview/
+*.joblib
+
+# Redundant / backup slide templates & temporary helper scripts
+*_backup.pptx
+hust_powerpoint_template_part02.pptx
+FDP_EVC_HUST_Presentation.pptx
+Group 5 Project FDP-EVC.pptx
+check_slides_detail.py
+inspect_layouts.py
+inspect_template.py
+parse_canva_content.py
+build_presentation.py

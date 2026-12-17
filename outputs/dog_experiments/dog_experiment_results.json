@@ -1,0 +1,149 @@
+{
+  "dataset": "Canine Eye Color Discovery Panel (Deane-Coe et al., Dryad h305b15)",
+  "n_dogs": 2769,
+  "n_blue_eyes": 108,
+  "blue_ratio": 0.039,
+  "pos_weight": 24.64,
+  "models_5fold_oof": {
+    "Logistic_Regression": {
+      "pr_auc": 0.5866,
+      "roc_auc": 0.8827,
+      "f1_at_0.5": 0.402,
+      "best_f1": 0.6298,
+      "best_threshold": 0.84,
+      "precision_at_best": 0.5827,
+      "recall_at_best": 0.6852
+    },
+    "Random_Forest": {
+      "pr_auc": 0.4713,
+      "roc_auc": 0.8819,
+      "f1_at_0.5": 0.5067,
+      "best_f1": 0.5841,
+      "best_threshold": 0.65,
+      "precision_at_best": 0.5593,
+      "recall_at_best": 0.6111
+    },
+    "Tuned_MLP_Weighted": {
+      "pr_auc": 0.5757,
+      "roc_auc": 0.8925,
+      "f1_at_0.5": 0.4578,
+      "best_f1": 0.6321,
+      "best_threshold": 0.88,
+      "precision_at_best": 0.6442,
+      "recall_at_best": 0.6204
+    }
+  },
+  "conformal_reject_option": {
+    "baseline": {
+      "acceptance_rate": 1.0,
+      "accuracy": 0.9718,
+      "f1_blue": 0.6321,
+      "precision_blue": 0.6442,
+      "recall_blue": 0.6204
+    },
+    "alpha_0.05": {
+      "target_coverage": 0.95,
+      "empirical_coverage": 0.9541,
+      "acceptance_rate": 0.9477,
+      "rejected_rate": 0.0523,
+      "accepted_accuracy": 0.9517,
+      "accepted_f1_blue": 0.5348,
+      "accepted_precision_blue": 0.4196,
+      "accepted_recall_blue": 0.7406
+    },
+    "alpha_0.10": {
+      "target_coverage": 0.9,
+      "empirical_coverage": 0.9088,
+      "acceptance_rate": 0.9523,
+      "rejected_rate": 0.0477,
+      "accepted_accuracy": 0.9544,
+      "accepted_f1_blue": 0.5408,
+      "accepted_precision_blue": 0.4308,
+      "accepted_recall_blue": 0.7288
+    },
+    "alpha_0.15": {
+      "target_coverage": 0.85,
+      "empirical_coverage": 0.8674,
+      "acceptance_rate": 0.9043,
+      "rejected_rate": 0.0957,
+      "accepted_accuracy": 0.9592,
+      "accepted_f1_blue": 0.5805,
+      "accepted_precision_blue": 0.4719,
+      "accepted_recall_blue": 0.7563
+    }
+  },
+  "top_12_shap_snps": [
+    {
+      "snp": "BICF2G630691391",
+      "chrom": 18,
+      "pos": 44924848,
+      "mean_abs_shap": 0.03799
+    },
+    {
+      "snp": "BICF2G630691280",
+      "chrom": 18,
+      "pos": 45018990,
+      "mean_abs_shap": 0.03609
+    },
+    {
+      "snp": "chr18_44987913",
+      "chrom": 18,
+      "pos": 44987913,
+      "mean_abs_shap": 0.0357
+    },
+    {
+      "snp": "BICF2G630691225",
+      "chrom": 18,
+      "pos": 45071876,
+      "mean_abs_shap": 0.02799
+    },
+    {
+      "snp": "BICF2G630691232",
+      "chrom": 18,
+      "pos": 45056049,
+      "mean_abs_shap": 0.02508
+    },
+    {
+      "snp": "BICF2G630691235",
+      "chrom": 18,
+      "pos": 45052977,
+      "mean_abs_shap": 0.02415
+    },
+    {
+      "snp": "BICF2P313459",
+      "chrom": 18,
+      "pos": 43834053,
+      "mean_abs_shap": 0.02337
+    },
+    {
+      "snp": "chr18_46011745",
+      "chrom": 18,
+      "pos": 46011745,
+      "mean_abs_shap": 0.02277
+    },
+    {
+      "snp": "BICF2P1248881",
+      "chrom": 18,
+      "pos": 43828866,
+      "mean_abs_shap": 0.02095
+    },
+    {
+      "snp": "BICF2P1510533",
+      "chrom": 18,
+      "pos": 46047729,
+      "mean_abs_shap": 0.02052
+    },
+    {
+      "snp": "chr18_49589784",
+      "chrom": 18,
+      "pos": 49589784,
+      "mean_abs_shap": 0.01911
+    },
+    {
+      "snp": "chr18_42354012",
+      "chrom": 18,
+      "pos": 42354012,
+      "mean_abs_shap": 0.0168
+    }
+  ]
+}

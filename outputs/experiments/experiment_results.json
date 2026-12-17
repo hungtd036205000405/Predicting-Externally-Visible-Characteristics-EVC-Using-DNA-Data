@@ -1,0 +1,359 @@
+{
+  "eye": {
+    "n_samples": 2481,
+    "classes": [
+      0,
+      2
+    ],
+    "class_counts": [
+      1438,
+      1043
+    ],
+    "dropped_rare_classes": {},
+    "Tuned_MLP": {
+      "accuracy": 0.9996,
+      "macro_f1": 0.9996,
+      "weighted_f1": 0.9996,
+      "macro_pr_auc": 0.9994
+    },
+    "Random_Forest": {
+      "accuracy": 0.996,
+      "macro_f1": 0.9959,
+      "weighted_f1": 0.996,
+      "macro_pr_auc": 1.0
+    },
+    "conformal_mlp": {
+      "baseline": {
+        "coverage": 1.0,
+        "acceptance_rate": 1.0,
+        "accuracy": 0.9996,
+        "macro_f1": 0.9996,
+        "n_accepted": 2481,
+        "n_total": 2481
+      },
+      "alpha_0.05": {
+        "target_coverage": 0.95,
+        "empirical_coverage": 0.9498,
+        "acceptance_rate": 0.9501,
+        "rejected_rate": 0.0499,
+        "accepted_accuracy": 0.9997,
+        "accepted_macro_f1": 0.9997
+      },
+      "alpha_0.10": {
+        "target_coverage": 0.9,
+        "empirical_coverage": 0.9017,
+        "acceptance_rate": 0.902,
+        "rejected_rate": 0.098,
+        "accepted_accuracy": 0.9996,
+        "accepted_macro_f1": 0.9996
+      },
+      "alpha_0.15": {
+        "target_coverage": 0.85,
+        "empirical_coverage": 0.8482,
+        "acceptance_rate": 0.8485,
+        "rejected_rate": 0.1515,
+        "accepted_accuracy": 0.9996,
+        "accepted_macro_f1": 0.9996
+      },
+      "alpha_0.20": {
+        "target_coverage": 0.8,
+        "empirical_coverage": 0.8002,
+        "acceptance_rate": 0.8005,
+        "rejected_rate": 0.1995,
+        "accepted_accuracy": 0.9996,
+        "accepted_macro_f1": 0.9996
+      }
+    },
+    "top_12_shap_snps": [
+      {
+        "snp": "rs16891982_C",
+        "mean_abs_shap": 2.80801
+      },
+      {
+        "snp": "rs12896399_T",
+        "mean_abs_shap": 1.23842
+      },
+      {
+        "snp": "rs12203592_T",
+        "mean_abs_shap": 0.40728
+      },
+      {
+        "snp": "rs28777_C",
+        "mean_abs_shap": 0.24455
+      },
+      {
+        "snp": "rs1805008_T",
+        "mean_abs_shap": 0.18042
+      },
+      {
+        "snp": "rs1545397_T",
+        "mean_abs_shap": 0.10633
+      },
+      {
+        "snp": "rs3114908_T",
+        "mean_abs_shap": 0.10506
+      },
+      {
+        "snp": "rs4959270_A",
+        "mean_abs_shap": 0.10197
+      },
+      {
+        "snp": "rs1805007_T",
+        "mean_abs_shap": 0.09052
+      },
+      {
+        "snp": "rs1805005_T",
+        "mean_abs_shap": 0.08696
+      },
+      {
+        "snp": "rs1426654_G",
+        "mean_abs_shap": 0.08073
+      },
+      {
+        "snp": "rs2228479_A",
+        "mean_abs_shap": 0.07534
+      }
+    ]
+  },
+  "hair": {
+    "n_samples": 2477,
+    "classes": [
+      1,
+      4,
+      5
+    ],
+    "class_counts": [
+      150,
+      816,
+      1511
+    ],
+    "dropped_rare_classes": {
+      "2": 4
+    },
+    "Tuned_MLP": {
+      "accuracy": 0.9806,
+      "macro_f1": 0.946,
+      "weighted_f1": 0.9814,
+      "macro_pr_auc": 0.9856
+    },
+    "Random_Forest": {
+      "accuracy": 0.9637,
+      "macro_f1": 0.9028,
+      "weighted_f1": 0.9619,
+      "macro_pr_auc": 0.9564
+    },
+    "conformal_mlp": {
+      "baseline": {
+        "coverage": 1.0,
+        "acceptance_rate": 1.0,
+        "accuracy": 0.9806,
+        "macro_f1": 0.946,
+        "n_accepted": 2477,
+        "n_total": 2477
+      },
+      "alpha_0.05": {
+        "target_coverage": 0.95,
+        "empirical_coverage": 0.9525,
+        "acceptance_rate": 0.9583,
+        "rejected_rate": 0.0417,
+        "accepted_accuracy": 0.994,
+        "accepted_macro_f1": 0.9828
+      },
+      "alpha_0.10": {
+        "target_coverage": 0.9,
+        "empirical_coverage": 0.906,
+        "acceptance_rate": 0.9069,
+        "rejected_rate": 0.0931,
+        "accepted_accuracy": 0.999,
+        "accepted_macro_f1": 0.9962
+      },
+      "alpha_0.15": {
+        "target_coverage": 0.85,
+        "empirical_coverage": 0.855,
+        "acceptance_rate": 0.8552,
+        "rejected_rate": 0.1448,
+        "accepted_accuracy": 0.9998,
+        "accepted_macro_f1": 0.9991
+      },
+      "alpha_0.20": {
+        "target_coverage": 0.8,
+        "empirical_coverage": 0.804,
+        "acceptance_rate": 0.804,
+        "rejected_rate": 0.196,
+        "accepted_accuracy": 1.0,
+        "accepted_macro_f1": 1.0
+      }
+    },
+    "top_12_shap_snps": [
+      {
+        "snp": "rs16891982_C",
+        "mean_abs_shap": 5.00007
+      },
+      {
+        "snp": "rs12203592_T",
+        "mean_abs_shap": 1.76994
+      },
+      {
+        "snp": "rs28777_C",
+        "mean_abs_shap": 1.38587
+      },
+      {
+        "snp": "rs1805007_T",
+        "mean_abs_shap": 0.75949
+      },
+      {
+        "snp": "rs2402130_G",
+        "mean_abs_shap": 0.69195
+      },
+      {
+        "snp": "rs4959270_A",
+        "mean_abs_shap": 0.66032
+      },
+      {
+        "snp": "rs2228479_A",
+        "mean_abs_shap": 0.40532
+      },
+      {
+        "snp": "rs1110400_C",
+        "mean_abs_shap": 0.23946
+      },
+      {
+        "snp": "rs1805005_T",
+        "mean_abs_shap": 0.22961
+      },
+      {
+        "snp": "rs1805008_T",
+        "mean_abs_shap": 0.21369
+      },
+      {
+        "snp": "rs12896399_T",
+        "mean_abs_shap": 0.19273
+      },
+      {
+        "snp": "rs1545397_T",
+        "mean_abs_shap": 0.17993
+      }
+    ]
+  },
+  "skin": {
+    "n_samples": 2472,
+    "classes": [
+      2,
+      3,
+      4
+    ],
+    "class_counts": [
+      1114,
+      157,
+      1201
+    ],
+    "dropped_rare_classes": {
+      "0": 8,
+      "1": 1
+    },
+    "Tuned_MLP": {
+      "accuracy": 0.9729,
+      "macro_f1": 0.9542,
+      "weighted_f1": 0.9732,
+      "macro_pr_auc": 0.9838
+    },
+    "Random_Forest": {
+      "accuracy": 0.9523,
+      "macro_f1": 0.9219,
+      "weighted_f1": 0.9525,
+      "macro_pr_auc": 0.975
+    },
+    "conformal_mlp": {
+      "baseline": {
+        "coverage": 1.0,
+        "acceptance_rate": 1.0,
+        "accuracy": 0.9729,
+        "macro_f1": 0.9542,
+        "n_accepted": 2472,
+        "n_total": 2472
+      },
+      "alpha_0.05": {
+        "target_coverage": 0.95,
+        "empirical_coverage": 0.9544,
+        "acceptance_rate": 0.9698,
+        "rejected_rate": 0.0302,
+        "accepted_accuracy": 0.9841,
+        "accepted_macro_f1": 0.9708
+      },
+      "alpha_0.10": {
+        "target_coverage": 0.9,
+        "empirical_coverage": 0.9069,
+        "acceptance_rate": 0.9137,
+        "rejected_rate": 0.0863,
+        "accepted_accuracy": 0.9926,
+        "accepted_macro_f1": 0.9865
+      },
+      "alpha_0.15": {
+        "target_coverage": 0.85,
+        "empirical_coverage": 0.8583,
+        "acceptance_rate": 0.8629,
+        "rejected_rate": 0.1371,
+        "accepted_accuracy": 0.9947,
+        "accepted_macro_f1": 0.9911
+      },
+      "alpha_0.20": {
+        "target_coverage": 0.8,
+        "empirical_coverage": 0.8125,
+        "acceptance_rate": 0.8164,
+        "rejected_rate": 0.1836,
+        "accepted_accuracy": 0.9951,
+        "accepted_macro_f1": 0.9921
+      }
+    },
+    "top_12_shap_snps": [
+      {
+        "snp": "rs1426654_G",
+        "mean_abs_shap": 2.63253
+      },
+      {
+        "snp": "rs1800414_C",
+        "mean_abs_shap": 2.20281
+      },
+      {
+        "snp": "rs28777_C",
+        "mean_abs_shap": 2.05055
+      },
+      {
+        "snp": "rs10756819_G",
+        "mean_abs_shap": 0.77635
+      },
+      {
+        "snp": "rs16891982_C",
+        "mean_abs_shap": 0.75962
+      },
+      {
+        "snp": "rs1805007_T",
+        "mean_abs_shap": 0.60517
+      },
+      {
+        "snp": "rs2228479_A",
+        "mean_abs_shap": 0.60429
+      },
+      {
+        "snp": "rs12203592_T",
+        "mean_abs_shap": 0.5485
+      },
+      {
+        "snp": "rs1126809_A",
+        "mean_abs_shap": 0.43109
+      },
+      {
+        "snp": "rs2402130_G",
+        "mean_abs_shap": 0.3925
+      },
+      {
+        "snp": "rs3114908_T",
+        "mean_abs_shap": 0.38245
+      },
+      {
+        "snp": "rs1805008_T",
+        "mean_abs_shap": 0.36395
+      }
+    ]
+  }
+}
